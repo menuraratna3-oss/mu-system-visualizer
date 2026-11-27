@@ -1,5 +1,3 @@
-<meta name="google-site-verification" content="wVkRmV6JHBq9QhCWGq-acz2JFpMErRkAiVP_pvJfVgM" />
-
 # 🎛️ M.U. System Visualizer
 ![System Visualizer Screenshot](screenshot2.png)
 
