@@ -1,4 +1,5 @@
 # 🎛️ M.U. System Visualizer
+![System Visualizer Screenshot](screenshot2.png)
 
 A real-time, always-on system audio visualizer built with Electron and the Web Audio API. It captures everything playing on your PC and visualizes it beautifully.
 
